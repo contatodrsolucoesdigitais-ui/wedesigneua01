@@ -12,6 +12,10 @@ para o público final fica no idioma desse público.
 O método está abaixo. Os checklists de cada framework estão em `references/frameworks.md`; leia esse arquivo
 antes da etapa 2. O modelo do relatório está em `references/modelo-relatorio.md`.
 
+**Resultados reais já medidos** (ofertas da DR Agency e de clientes, com verba, conversas, custos e o que
+funcionou ou não) estão em `references/resultados-reais.md`. Leia **antes da etapa 1** sempre que a oferta for
+de site, estrutura, social media, saúde, beleza ou negócio local, e cite esses dados no veredito.
+
 ---
 
 ## Regras que não se quebram
@@ -116,3 +120,6 @@ Simulação de personas (entrevistas por IA, MiroFish etc.) entra só como **eta
 
 Leia a análise anterior e os resultados reais (planilha, métricas de anúncio, vendas). Compare o previsto com o
 real, diga o que se confirmou e o que não, e atualize as recomendações. **Dado real sempre vence análise.**
+
+Depois de qualquer teste real, **registre o resultado em `references/resultados-reais.md`** (data, oferta,
+canal, verba, conversas, vendas e o aprendizado) e atualize a tabela de regras no topo se algo mudou.
