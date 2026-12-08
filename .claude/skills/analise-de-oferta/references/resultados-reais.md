@@ -60,6 +60,12 @@ R$ 8,64 · 9 cliques · **0 conversas** [dado]. Leitura: sem sinal; nicho/criati
 
 ---
 
+### 2.5 InstaContábil (conteúdo diário para escritórios de contabilidade)
+| Data | Oferta | Canal | Resultado |
+|---|---|---|---|
+| 2026-12 | Posts diários de notícias contábeis com a marca do escritório | Prospecção fria | **1 venda: R$ 900 por 3 meses (R$ 300/mês)** [dado] |
+Próximo: teste em tráfego pago com amostra grátis automatizada (logo → arte do dia). Registrar resultado.
+
 ## 3. Clientes
 
 ### 3.1 La Vera Pizza (Guaratinguetá) — delivery, Meta → WhatsApp, 21–24/10/2026
