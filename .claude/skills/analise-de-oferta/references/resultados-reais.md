@@ -64,7 +64,7 @@ R$ 8,64 · 9 cliques · **0 conversas** [dado]. Leitura: sem sinal; nicho/criati
 | Data | Oferta | Canal | Resultado |
 |---|---|---|---|
 | 2026-12 | Posts diários de notícias contábeis com a marca do escritório | Prospecção fria | **1 venda: R$ 900 por 3 meses (R$ 300/mês)** [dado] |
-Portão atual (Escada de Evidência, 2026-12-12): **0**. Win/loss e concorrência pendentes; ver `pesquisa/instacontabil/validacao.md`. Anúncio congelado até passar portões 0 e 2. Registrar resultado.
+Prospecção: no máximo 30 abordagens para 1 venda (~3%) [dado, relato do Douglas; respostas e pedidos de preço não contados]. Portão atual (Escada de Evidência, 2026-12-12): **0 formal, 2 provável**. Win/loss e concorrência pendentes; ver `pesquisa/instacontabil/validacao.md`. Anúncio congelado até passar portões 0 e 2. Registrar resultado.
 
 ## 3. Clientes
 
