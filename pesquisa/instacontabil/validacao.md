@@ -80,3 +80,15 @@ O código da página não está neste repositório: preciso do projeto/arquivo (
 ## Só depois, se passar: anúncio
 `plano-trafego.md` fica congelado até: portão 0 ok + portão 2 ok + página corrigida + checklist liberado.
 Anúncio sempre criado **pausado**; ativação só com "sim" do Douglas.
+
+## Ficha do portão 4 (teste de anúncio) — rascunho 2026-12-12
+Teto de custo por cliente fechado: **R$ 150 a R$ 270** (definido pelo Douglas, = lucro que o cliente deixa) [dado do dono].
+| Campo | Preenchimento |
+|---|---|
+| Hipótese | A mensagem que vende na prospecção (~1 venda em ≤30 abordagens) gera cliente no Meta a ≤ R$ 270 |
+| Verba máxima | **R$ 270 no total** (= o teto). Gastou R$ 270 sem venda → parar |
+| Ritmo | R$ 25/dia, até 7 dias ou até R$ 270 |
+| Contas [estimativa] | Para CAC ≤ R$ 270 com 3% de conversa→venda: custo/conversa ≤ ~R$ 8. Para CAC ≤ R$ 150: ≤ ~R$ 4,50 |
+| Métricas | custo/conversa · logo enviado · pediu preço · sinal · venda |
+| Regra | 1 venda com gasto ≤ R$ 270 → repetir 7 dias. 0 venda e custo/conversa > R$ 8 → parar (canal/público). 0 venda mas custo ok e logos enviados → ajustar conversa/preço 1× |
+| Pendente | número do WhatsApp, página com 3 planos (Modelo 1), mensagem que vendeu, checklist operacional |
