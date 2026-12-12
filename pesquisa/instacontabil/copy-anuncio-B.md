@@ -1,29 +1,28 @@
-# Anúncio B — Solução + oferta + preço (só copy) — 2026-12-12
+# Anúncio B — Solução + oferta + preço (só copy) — v2, 2026-12-12
 
-Teste: anúncio estático, Meta → WhatsApp, junto do anúncio A (amostra com logo). Criar **pausado**; ativar só após "Aprovado" e "sim" do Douglas.
+Solução (definida pelo Douglas): manter os clientes do escritório atualizados sobre as mudanças do fisco, com uma notícia por dia útil trazendo as principais mudanças. Anúncio criado **pausado**; ativar só após "Aprovado" e "sim" do Douglas.
 
-## Texto dentro da arte (4:5, 3 zonas)
+## Texto dentro da arte
 - Faixa topo: **PARA DONOS DE ESCRITÓRIO DE CONTABILIDADE**
-- Título: **Post novo todo dia útil, com a sua marca.**
-- Apoio: A notícia contábil do dia já vem em arte e legenda. Você aprova no celular e posta.
-- Mockup (marca fictícia, legenda "exemplo · marca fictícia"): "Prazos do mês: o que o seu cliente precisa entregar" · "Imposto de Renda: quem precisa declarar" · "eSocial: o que muda no departamento pessoal"
-- Três itens: Feed, stories e carrossel · Legenda pronta · Sem senha do Instagram
+- Título: **Mantenha seus clientes atualizados sobre as mudanças do fisco.**
+- Apoio: Todo dia útil, uma notícia com as principais mudanças, em arte e legenda com a marca do seu escritório.
+- Itens: Você aprova no celular · Feed, stories e carrossel · Sem senha do Instagram
 - Preço: **Planos a partir de R$ 197/mês**
 - Rodapé: **Peça uma arte de teste com o seu logo, sem compromisso.** [Chamar no WhatsApp]
 
 ## Textos do anúncio (Meta)
-- **Texto principal:** Dono de escritório de contabilidade: seu Instagram precisa de post novo todo dia útil, mas falta tempo para acompanhar a legislação e ainda montar a arte. O InstaContábil lê as fontes oficiais, escolhe a notícia que interessa ao seu cliente e entrega arte e legenda com a marca do seu escritório. Você só aprova no celular. Planos a partir de R$ 197/mês. Peça uma arte de teste com o seu logo.
-- **Título:** Post todo dia útil com a sua marca
+- **Texto principal:** Seu cliente quer saber o que mudou no fisco, e quem avisa primeiro vira a referência. O InstaContábil acompanha as fontes oficiais e entrega todo dia útil a notícia com as principais mudanças, em arte e legenda com a marca do seu escritório. Você só aprova no celular. Planos a partir de R$ 197/mês. Peça uma arte de teste com o seu logo.
+- **Título:** Cliente atualizado sobre o fisco, todo dia
 - **Descrição:** A partir de R$ 197/mês
 - **Botão:** Enviar mensagem (WhatsApp)
 - **Mensagem pré-preenchida:** Quero saber mais do InstaContábil e ver uma arte de teste com a minha marca
 
-## Variações de título (testar uma por vez, se sobrar verba)
-1. Post todo dia útil com a sua marca
-2. Seu escritório no Instagram sem escrever nada
-3. A notícia contábil do dia, já em arte
+## Variações de título (uma por vez)
+1. Cliente atualizado sobre o fisco, todo dia
+2. Quem avisa primeiro sobre o fisco vira a referência
+3. Seu cliente informado das mudanças, sem você escrever
 
-## Cuidados (reprovação e CDC)
-- Sem logo de Receita/Diário Oficial/Fenacon; sem "Reforma Tributária" no anúncio; sem "URGENTE".
-- Não prometer cliente novo nem resultado. Não usar "o sistema aprende" nem horário fixo (7h30) sem garantia de entrega.
-- Preço é o do plano de entrada [AJUSTE se mudar]. Contrato de 3 meses e adicional de publicação: explicar na conversa.
+## Cuidados
+- Sem logo de Receita/Diário Oficial/Fenacon, sem "Reforma Tributária", sem "URGENTE", sem promessa de cliente novo.
+- "Quem avisa primeiro vira a referência" = [hipótese]; confirmar no win/loss.
+- "Acompanha as fontes oficiais" só se o sistema faz isso hoje. Preço do plano de entrada [AJUSTE se mudar].
