@@ -3,7 +3,7 @@
 ## Onde está hoje
 | Portão | Status | Evidência |
 |---|---|---|
-| 0. Mercado | **Não testado** | Falta: concorrentes (Ad Library/Porter) e volume de busca (Keyword Planner) |
+| 0. Mercado | **Parcial (12/12/2026)** | Anúncios: 1 confirmado >60 dias, 2 limítrofes; volume de busca não medido. Ver Passo 2 |
 | 1. Problema | Não testado | Nenhuma entrevista Mom Test com contador |
 | 2. Mensagem | Parcial | 1 venda por prospecção fria [dado], mas **a mensagem que vendeu não está registrada** |
 | 3. Oferta e preço | 1 pagamento [dado] | R$ 900 / 3 meses (R$ 300/mês). Motivo da compra desconhecido |
@@ -19,13 +19,29 @@ Ver `.claude/skills/validador-de-oferta/references/win-loss.md`. Perguntas ao Do
 4. O que ele disse que o fez fechar? Houve objeção (preço, contrato de 3 meses, "e se eu não gostar")?
 5. Ele usava ou considerou outro fornecedor? Pagou como (Pix, sinal, tudo)? Em quantos dias?
 
-## Passo 2 — Portão 0 (mercado)
-- Concorrentes que vendem conteúdo/marketing para contadores: Porter `facebook-public-data` ou Biblioteca de
-  Anúncios (Chrome). Registrar: nome, oferta, preço, há quantos dias anuncia, link.
-- Demanda: Keyword Planner (Supermetrics) — "marketing contábil", "posts para contador", "marketing para
-  escritório de contabilidade", "social media para contabilidade", "conteúdo para contadores".
-- Passa se ≥3 concorrentes anunciam há >60 dias **ou** há busca relevante.
-- Pré-requisito: conectores Porter e Supermetrics autorizados nesta sessão (não verificado ainda).
+## Passo 2 — Portão 0 (mercado) — coletado em 12/12/2026
+Fonte: Biblioteca de Anúncios da Meta (Brasil, anúncios ativos), buscas "marketing para contadores" (~81 resultados)
+e "marketing contábil" (~300; 38 lidos). [dado] Limite: a data é do **anúncio**, não do anunciante (pode anunciar há mais
+tempo com outro criativo) e não vi preço em nenhum.
+
+| Anunciante | Anúncio (início) | Dias no ar | O que vende (pelo texto) |
+|---|---|---|---|
+| Contador (página) | 15/09/2026 | **88** | "Quantas agências de marketing você já contratou pra sua contabilidade?" — marketing para contabilidade |
+| Grupo Studio | 08/10 e 20/10 | 65 / 53 | "Advogados, contadores e empresários:" — oferta não verificada |
+| Anderson Hernandes | 15/10 | 58 | "Depender quase só de indicação..." — captação para contabilidade |
+| Meu Marketing Contábil | 31/10 | 42 | "Contador, não basta ter uma fachada bonita" — concorrente direto no nome |
+| Grupo DPG / Marta Giove (mesmo texto, 7 anúncios) | 16/11 a 09/12 | 26–34 | "Análise de especialistas no nicho de contabilidade para o Marketing do seu escritório" |
+| Contador Agora | 24/11 | 18 | "Seu próximo cliente pode estar pesquisando no Google" — captação |
+| IA Facilita | 16/10 | 57 | IA para escritório (vizinho, não é conteúdo) |
+
+[análise] **Há ≥6 anunciantes ativos vendendo marketing a contadores, mas só 1 confirmado há >60 dias.** Critério do
+portão (≥3 há meses) **não confirmado**. Leitura: mercado ativo e recente (sinal de que há quem pague), sem prova
+de longevidade. Concorrentes vendem "marketing/captação", não "posts diários prontos com notícia" — o
+InstaContábil pode ter nicho próprio, mas isso é [hipótese].
+- **Pendente:** abrir os 3 anúncios mais antigos (Contador, Grupo Studio, Anderson) para ver oferta, preço e página;
+  Keyword Planner (não rodou: o Supermetrics pede o ID da conta Google Ads e a descoberta de contas não está
+  disponível nesta sessão).
+- Porter `facebook-public-data` só busca Páginas, não anúncios; a coleta foi pelo navegador do app.
 
 ## Passo 3 — Corrigir a página (antes de qualquer tráfego)
 | # | Problema | Correção |
