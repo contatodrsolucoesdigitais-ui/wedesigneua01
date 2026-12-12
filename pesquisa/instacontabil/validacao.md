@@ -43,6 +43,16 @@ InstaContábil pode ter nicho próprio, mas isso é [hipótese].
   disponível nesta sessão).
 - Porter `facebook-public-data` só busca Páginas, não anúncios; a coleta foi pelo navegador do app.
 
+
+### Busca de anúncios parecidos (12/12/2026, Biblioteca de Anúncios, Brasil, ativos)
+Termos: "posts prontos contabilidade" (~700 resultados, 47 lidos), "instagram para contadores" (~300, 65 lidos). [dado]
+- **Nenhum anúncio vendendo posts/notícias prontas com a marca do escritório.** O mais próximo é a HubStrom
+  (27/11): app com a logo do escritório para o cliente recalcular guia (outro produto, mesmo público).
+- Quem anuncia para contador: software (Olist, Emitte, Ottimizza, Makro, Ledware), cursos/pós em reforma tributária
+  (BSSP, Ebpós, Fellipe Guerra), certificadoras, seguros e mentorias. [análise] Público muito disputado por anunciantes
+  que vendem ferramenta e curso; ninguém no formato do InstaContábil.
+- Leitura: sem concorrente direto em anúncio = nicho aberto **ou** categoria que não compensa anunciar. Só teste real separa. [hipótese]
+
 ## Passo 3 — Corrigir a página (antes de qualquer tráfego)
 | # | Problema | Correção |
 |---|---|---|
